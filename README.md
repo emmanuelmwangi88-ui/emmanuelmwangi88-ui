@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Trevor 👋
+# Hi, I'm Emmanuel 👋
 
 **Fullstack web & app developer · AI developer · Nairobi, Kenya 🇰🇪**
 
